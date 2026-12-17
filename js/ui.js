@@ -82,12 +82,21 @@
     $('stageIcon').classList.toggle('many', S.game === 'bag' && icon.length > 4);
   }
 
+  /* New buttons land where the old ones were: ignore the second half of a
+     double tap, or it would skip the answer. */
+  var settling = null;
+  function settle() {
+    clearTimeout(settling);
+    settling = setTimeout(function () { settling = null; }, 450);
+  }
+
   function buttons(list) {
+    settle();
     $('buttons').innerHTML = '';
     list.forEach(function (b) {
       var el = document.createElement('button');
       el.className = b[0]; el.textContent = b[1];
-      el.addEventListener('click', function () { if (!S.busy) b[2](); });
+      el.addEventListener('click', function () { if (!S.busy && !settling) b[2](); });
       $('buttons').appendChild(el);
     });
   }
@@ -213,6 +222,7 @@
     var gift = V.SOUVENIRS[total() - 1];
     S.busy = false;
     show('done');
+    settle();
     $('doneIcon').textContent = gift || '⭐';
     $('doneText').textContent = gift ? 'Well done! This is for your suitcase.' : 'Well done!';
     $('doneNew').textContent = fresh ? '🔓 New game: ' + V.GAMES[after].name : '';
@@ -249,8 +259,8 @@
     A.say(['en', line]);
   });
   $('btnBack').addEventListener('click', home);
-  $('btnRest').addEventListener('click', home);
-  $('btnMore').addEventListener('click', function () { start(S.game); });
+  $('btnRest').addEventListener('click', function () { if (!settling) home(); });
+  $('btnMore').addEventListener('click', function () { if (!settling) start(S.game); });
   $('btnNight').addEventListener('click', function () { night = !night; V.save('night', night); paintNight(); });
   $('btnVoice').addEventListener('click', function () { A.stop(); A.chime(); A.later(function () { A.say(['en', "Hi! I'm Coco!"], ['es', '¡Hola! ¡Buen viaje!']); }, 900); });
   $('btnUnlock').addEventListener('click', function () { openAll = true; V.save('openAll', true); home(); });
