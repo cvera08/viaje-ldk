@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<title>Viaje LDK</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#b388ff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Viaje LDK">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button id="btnBack" class="btn-round hidden" aria-label="Back">←</button>
+    <h1 class="brand" id="brand">🚗 Viaje LDK</h1>
+    <button id="btnNight" class="btn-round" aria-label="Night">🌙</button>
+  </header>
+
+  <section id="screen-home" class="screen">
+    <div class="hero">
+      <div class="hero-coco" id="heroCoco"></div>
+      <div class="bubble" id="heroBubble">Hi! Let's go on a trip!</div>
+    </div>
+    <div class="games" id="games"></div>
+    <div class="souvenirs" id="souvenirs"></div>
+    <p class="offline-status" id="offlineStatus">⏳ Guardando para usar sin internet…</p>
+    <details class="grownups">
+      <summary>Para grandes 👨‍👩‍👧</summary>
+      <p>Es para jugar hablando y mirando por la ventanilla, no la pantalla. Coco pregunta, ella contesta en voz alta y marca sola cómo le fue. Las dos respuestas avanzan: nunca se traba.</p>
+      <p>Al terminar una ronda de 5 se abre el juego siguiente. 💡 ayuda en español. 🌙 oscurece la pantalla y pide cosas que se ven de noche.</p>
+      <p>Si se marea, mejor guardar el celular y seguir jugando de palabra.</p>
+      <p>Todo queda en este celular. No borres el ícono: se borraría el progreso. Versión <span id="buildNo"></span>.</p>
+      <button class="btn-soft" id="btnVoice">🔊 Probar las voces</button>
+      <button class="btn-soft" id="btnUnlock">🔓 Abrir todos los juegos</button>
+    </details>
+  </section>
+
+  <section id="screen-play" class="screen play hidden">
+    <div class="dots" id="dots"></div>
+    <div class="stage">
+      <div class="stage-icon" id="stageIcon"></div>
+      <p class="stage-text" id="stageText"></p>
+      <p class="stage-es" id="stageEs"></p>
+    </div>
+    <div class="buttons" id="buttons"></div>
+  </section>
+
+  <section id="screen-done" class="screen play hidden">
+    <div class="stage">
+      <div class="stage-icon" id="doneIcon"></div>
+      <p class="stage-text" id="doneText"></p>
+      <p class="stage-es" id="doneNew"></p>
+    </div>
+    <div class="buttons">
+      <button class="btn-main" id="btnRest">🌄 Rest and look outside</button>
+      <button class="btn-side" id="btnMore">🔁 Play again</button>
+    </div>
+  </section>
+</div>
+
+<script src="js/content.js?v=1"></script>
+<script src="js/songs.js?v=1"></script>
+<script src="js/deck.js?v=1"></script>
+<script src="js/coco.js?v=1"></script>
+<script src="js/audio.js?v=1"></script>
+<script src="js/storage.js?v=1"></script>
+<script src="js/offline.js?v=1"></script>
+<script src="js/ui.js?v=1"></script>
+</body>
+</html>
