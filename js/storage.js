@@ -7,7 +7,9 @@
   V.load = function (key, fallback) {
     try {
       var raw = window.localStorage.getItem(PREFIX + key);
-      if (raw !== null) return JSON.parse(raw);
+      var value = raw === null ? null : JSON.parse(raw);
+      /* A damaged value must never keep the game from opening. */
+      if (value !== null && typeof value === typeof fallback && Array.isArray(value) === Array.isArray(fallback)) return value;
     } catch (e) { /* private mode or damaged value */ }
     return memory[key] === undefined ? fallback : memory[key];
   };
