@@ -2,7 +2,7 @@
    English words come from her first-grade bank in english-ldk. */
 (function (V) {
   'use strict';
-  V.BUILD = 1;
+  V.BUILD = 2;
   V.ROUND = 5;
 
   /* In this order: finishing one round of a game opens the next. */
