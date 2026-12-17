@@ -12,7 +12,7 @@
       notes: 'C5 C5 G5 G5 A5 A5 G5*2 | F5 F5 E5 E5 D5 D5 C5*2' },
     { id: 'martinillo', icon: '🔔', en: 'Are You Sleeping?', es: 'Martinillo', clue: 'Alguien se quedó dormido y suenan las campanas.', bpm: 140,
       notes: 'C5 D5 E5 C5 C5 D5 E5 C5 | E5 F5 G5*2 E5 F5 G5*2 G5*.5 A5*.5 G5*.5 F5*.5 E5 C5 G5*.5 A5*.5 G5*.5 F5*.5 E5 C5 C5 G4 C5*2 C5 G4 C5*2' },
-    { id: 'birthday', icon: '🎂', en: 'Happy Birthday', es: 'El Payaso Plin Plin, ¡o el Feliz Cumpleaños! Tienen la misma música', clue: 'Puede ser de un payaso, ¡o de una torta con velitas!', bpm: 120,
+    { id: 'birthday', icon: '🎂', en: 'Happy Birthday', es: 'El Payaso Plin Plin, o el Feliz Cumpleaños', clue: 'Puede ser de un payaso, ¡o de una torta con velitas!', bpm: 120,
       notes: 'G4*.75 G4*.25 A4 G4 C5 B4*2 | G4*.75 G4*.25 A4 G4 D5 C5*2 G4*.75 G4*.25 G5 E5 C5 B4 A4*2 F5*.75 F5*.25 E5 C5 D5 C5*2' },
     { id: 'jingle', icon: '🛷', en: 'Jingle Bells', es: 'Navidad, Navidad', clue: 'Es de Navidad y suenan cascabeles.', bpm: 170,
       notes: 'E5 E5 E5*2 E5 E5 E5*2 E5 G5 C5*1.5 D5*.5 E5*4 | F5 F5 F5*1.5 F5*.5 F5 E5 E5 E5*.5 E5*.5 E5 D5 D5 E5 D5*2 G5*2' },

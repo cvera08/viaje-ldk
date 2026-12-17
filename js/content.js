@@ -134,7 +134,7 @@
     d('two', '✌️', 'Show me two fingers!', '¡Mostrame dos dedos!'),
     d('sum4', '🖐️', 'Show me two plus two fingers!', '¡Mostrame dos más dos dedos!'),
     d('sum7', '🖐️', 'Show me five plus two fingers!', '¡Mostrame cinco más dos dedos!'),
-    d('sum9', '🖐️', 'Show me ten minus one fingers!', '¡Mostrame diez menos uno, con los dedos!'),
+    d('sum9', '🖐️', 'Show me ten minus one!', '¡Mostrame diez menos uno!'),
     d('cat', '🐱', 'Be a cat! Meow!', '¡Sé un gato! ¡Miau!'),
     d('mouse', '🐭', 'Be a little mouse!', '¡Sé un ratoncito!'),
     d('fish', '🐟', 'Be a fish! Show me your mouth!', '¡Sé un pez! ¡Mostrame la boca!'),
